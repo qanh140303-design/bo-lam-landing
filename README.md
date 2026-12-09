@@ -6,7 +6,7 @@ Tải thư mục này về máy khác, cài một lần, mở Claude Code trong 
 
 **1. Cài và đăng nhập Claude Code.** Hướng dẫn: https://code.claude.com/docs/en/setup. Dùng trong VS Code cũng được.
 
-**2. Tải bộ này.** Vào trang GitHub của bộ, bấm **Code**, chọn **Download ZIP**, giải nén vào nơi dễ nhớ, ví dụ `Desktop\bo-lam-landing`. Máy có sẵn Git và đã đăng nhập GitHub thì chạy:
+**2. Tải bộ này.** Vào trang GitHub của bộ, bấm **Code**, chọn **Download ZIP**, giải nén vào nơi có đường dẫn ngắn, ví dụ `Desktop\bo-lam-landing`. Máy có sẵn Git và đã đăng nhập GitHub thì chạy:
 
 ```bash
 gh repo clone qanh140303-design/bo-lam-landing

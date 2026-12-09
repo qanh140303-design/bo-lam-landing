@@ -2,6 +2,8 @@
 
 Bộ tài liệu dùng chung cho mọi khách: audit, redesign, thiết kế mới, cả front-end lẫn back-end. Mỗi điều đều có link nguồn mà agent đã mở và đọc thật. Ghi "(Suy luận)" là ý kiến của mình, không phải của nguồn.
 
+Các mã U1–U4 (trải nghiệm), I1–I4 (giao diện), K1–K5 (kỹ thuật) trong tài liệu là mã tiêu chí chấm website, chỉ để phân loại. Làm landing page thì bỏ qua mã, đọc nội dung.
+
 | File | Dùng khi |
 |---|---|
 | [ui-ux.md](ui-ux.md) | Chấm U1–U4, I1–I4, K2: nguyên tắc UX có số liệu, quy tắc chữ/màu/khoảng cách, xu hướng 2025–2026, cách tránh "trông như AI làm", landing page, thương mại điện tử (Baymard) |

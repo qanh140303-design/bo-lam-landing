@@ -1,6 +1,6 @@
 <!-- Các phần tăng uy tín, chép vào index.html của trang mới. Bản hoàn chỉnh có CSS: du-an/_mau-d3k2/site/index.html và css/site.css.
      GIỮ NGUYÊN id, name, class và data-* bên dưới: js/tu-van.js và tools/thu-landing.mjs tìm theo các tên đó.
-     Chữ [CẦN NỘI DUNG] phải thay bằng nội dung thật trước khi push. Chưa có lời khách thật thì xin chủ shop, không tự viết. -->
+     Chữ [CẦN NỘI DUNG] phải thay bằng nội dung thật trước khi push; thu-landing báo HỎNG nếu còn chữ đó. Chưa có lời khách thật thì dùng bản 1b, xin chủ shop, không tự viết. -->
 
 <!-- 1. Lời người đã mua. data-danh-gia: mã sản phẩm trên Polome, nhiều mã cách nhau bằng dấu phẩy. Đánh giá đã duyệt trên Polome tự thêm vào đầu danh sách. -->
 <section class="k" id="khach"><div class="r">
@@ -9,11 +9,18 @@
   <p class="nho" data-polome hidden></p><p class="nho">Đánh giá thật của người đã mua. Cảm nhận của mỗi người có thể khác nhau.</p>
 </div></section>
 
+<!-- 1b. Dùng THAY cho phần 1 khi chưa có lời khách thật. Trên polome.vn cả phần này ẩn, và tự hiện khi Polome có đánh giá đã duyệt. Ở bản xem thử, ô data-cho hiện ra để nhắc chủ shop.
+<section class="k" id="khach" hidden><div class="r">
+  <h2>Người đã mua nói gì?</h2><p class="cho" data-cho hidden>[CẦN NỘI DUNG] Chưa có đánh giá thật. Shop gửi lời khách đã mua để đưa lên đây.</p>
+  <ul tabindex="0" aria-label="Lời khách đã mua, vuốt ngang để xem thêm" data-danh-gia="MA_SAN_PHAM"></ul><p class="nho" data-polome hidden></p>
+</div></section>
+-->
+
 <!-- 2. Món kèm trong combo: phần riêng, hiện sẵn, đặt trước phần mua. Trang không có combo thì bỏ. -->
 <section class="k" id="mon-kem"><div class="r hai">
   <img src="img/mon-kem.webp" alt="[CẦN NỘI DUNG: mô tả ảnh]" width="640" height="447" loading="lazy">
   <div><h2>[CẦN NỘI DUNG: tên món kèm khách quen gọi] trong combo</h2>
-    <dl class="hang"><div><dt>Công dụng</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Cách dùng</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Dành cho</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Công bố số</dt><dd>[CẦN NỘI DUNG]</dd></div></dl></div>
+    <dl class="hang"><div><dt>Công dụng</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Hàm lượng</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Cách dùng</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Dành cho</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Người mua chấm</dt><dd>[CẦN NỘI DUNG, chưa có thì bỏ dòng này]</dd></div><div><dt>Công bố số</dt><dd>[CẦN NỘI DUNG]</dd></div></dl></div>
 </div></section>
 
 <!-- 3. Để lại số. data-sp: mã sản phẩm gửi kèm cho shop. -->

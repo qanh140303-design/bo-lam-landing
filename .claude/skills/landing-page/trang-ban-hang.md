@@ -17,8 +17,8 @@ Mọi trang bán sản phẩm phải có đủ các phần dưới đây trướ
 
 ## Lời khách: chỉ dùng của thật
 
-- **Không bao giờ tự viết đánh giá**. Khách tin đó là người mua thật, nên đây là quảng cáo sai sự thật. Chưa có thì để ô `[CẦN NỘI DUNG]` chỉ hiện ở bản xem thử, và soạn giúp chủ shop tin nhắn xin nhận xét của khách cũ.
-- Tìm theo thứ tự: đánh giá trên Polome, dữ liệu sàn của shop, trang cũ của shop, trang của hãng, sàn nước ngoài bán đúng sản phẩm đó.
+- **Không bao giờ tự viết đánh giá**. Khách tin đó là người mua thật, nên đây là quảng cáo sai sự thật. Chưa có thì dùng bản 1b trong `mau/phan-uy-tin.html` (ô nhắc `data-cho` chỉ hiện ở bản xem thử), và soạn giúp chủ shop tin nhắn xin nhận xét của khách cũ.
+- Dùng ngay: đánh giá trên Polome và lời khách chủ shop gửi. Muốn lấy thêm ở sàn của shop, trang cũ của shop, trang của hãng hay sàn nước ngoài bán đúng sản phẩm đó thì hỏi chủ shop trước.
 - Chép nguyên văn, rút gọn tên khách. Nguồn và ngày ghi trong README của repo; trên trang chỉ cần một câu ngắn. Lời khách nói chung về hãng thì phải ghi là nói chung.
 - Không lấy lời kể công dụng ngoài hồ sơ công bố, như tăng chiều cao, ngủ ngon, hết bệnh.
 - Đối chiếu các con số trước khi dùng. Hai nguồn khác nhau thì dùng số kiểm được và báo chủ shop chỗ lệch.

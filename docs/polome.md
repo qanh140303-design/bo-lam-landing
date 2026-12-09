@@ -22,6 +22,8 @@ localStorage.setItem('cart', JSON.stringify(L)); location.href = '/gio-hang';
 
 Cách làm đầy đủ ở `du-an/_mau-d3k2/site/js/site.js`. Ngoài polome.vn, nút mua mở trang sản phẩm.
 
+Mã sản phẩm: `tools/doc-trang.mjs` in ra ở dòng "Mã sản phẩm" (lấy từ `sku` trong JSON-LD của trang). `v` là thứ tự phân loại trên trang sản phẩm, đếm từ 0; trang không có phân loại thì `v` là 0.
+
 | Sản phẩm | Mã |
 |---|---|
 | D3K2 Pure Vitality | 15 (v 0: 1 lọ, 1: 2 lọ, 2: combo váng sữa canxi) |

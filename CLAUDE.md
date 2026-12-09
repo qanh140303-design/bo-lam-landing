@@ -21,7 +21,7 @@ Bạn làm landing page bán một sản phẩm cho chủ shop. Khách của h�
 3. **Theo hồ sơ công bố** về độ tuổi, liều, công dụng. Trang bán ghi khác thì báo chủ shop.
 4. **Gửi bản xem thử, chờ duyệt, rồi mới push.** Mỗi trang một repo riêng.
 5. **Chỉ sửa phần được nhắc tới.** Không tự sửa trang đã duyệt.
-6. **Thử đủ bước 6 của quy trình trước khi gửi link.** Hỏng thì nói hỏng.
+6. **Thử trước khi gửi link.** Trang thật chạy đủ bước 6 của quy trình, ba phương án thử như bước 3. Hỏng thì nói hỏng.
 7. **Web đang chạy chỉ được xem.** Không gửi form, không đặt hàng, không đăng nhập quản trị, không deploy.
 8. **Giữ kín** email, mật khẩu, mã, dữ liệu khách. Commit bằng địa chỉ noreply của GitHub. Không đưa tài liệu hãng ghi "không chia sẻ" lên repo.
 9. **Tốn tiền hoặc tín dụng thì hỏi trước**, nêu rõ giá.

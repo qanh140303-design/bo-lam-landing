@@ -41,6 +41,8 @@ Làm ba màn đầu khác hẳn nhau về ý tưởng, không chỉ khác màu. 
 - Ý tưởng lấy từ chính sản phẩm: lọ thì xoay để đọc nhãn, bộ nhiều mẫu thì đặt lên bàn xoay.
 - Dùng skill `taste-skill` để chọn hướng, `docs/anh-va-3d.md` để làm ảnh nền và hộp 3D.
 
+Trước khi gửi, ba phương án chỉ cần chạy `do-tai.mjs`, `thu-30-hinh.mjs` và xem ảnh chụp ở cỡ điện thoại. `thu-landing.mjs` dành cho trang thật, vì cần có form và phần lời khách.
+
 **Dừng lại** cho chủ shop chọn. Chủ shop có thể ghép phần của bản này vào bản kia.
 
 ## 4. Dựng trang thật
@@ -51,6 +53,7 @@ Trang tĩnh HTML, CSS, JavaScript thuần trong `du-an/<slug>/site/`, không c�
 site/  index.html  README.md  css/site.css  js/site.js  js/tu-van.js  img/  fonts/
 ```
 
+- Ghi màu, font, khoảng cách, giọng văn đã chốt vào `design/vibe.md` theo `mau/vibe.md`.
 - Đủ tám phần bắt buộc trong `.claude/skills/landing-page/trang-ban-hang.md`.
 - Phần lời khách, món kèm, form, thanh dính: chép khung từ `mau/phan-uy-tin.html`, chép `mau/tu-van.js` vào `js/`.
 - Nội dung chính nằm sẵn trong HTML. Không có JavaScript hoặc không có WebGL thì trang vẫn đọc và mua được.
@@ -85,7 +88,7 @@ node tools/mobile-lab.mjs "<địa chỉ xem thử>" --gpu --cpu 2 --net 4g --ou
 - Tự nhìn ảnh chụp, đừng chỉ tin chữ ĐẠT.
 - Máy tính không giả lập được hết Safari. Nhờ chủ shop mở thử trên iPhone thật.
 
-**Xong khi:** không còn dòng HỎNG, ảnh chính dưới 2 giây, tổng tải dưới 400 KB (có thư viện 3D thì dưới 650 KB), nhảy bố cục bằng 0.
+**Xong khi:** không còn dòng HỎNG, ảnh chính dưới 2 giây, tổng tải dưới 400 KB (có thư viện 3D thì dưới 650 KB), nhảy bố cục bằng 0. Với `mobile-lab`: khung hình lúc cuộn trung bình dưới 20 ms, không có khung "đứng" nào, không lỗi. Trên 50 ms là giật thấy được.
 
 ## 7. Gửi bản xem thử
 

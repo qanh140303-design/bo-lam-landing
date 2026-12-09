@@ -7,7 +7,7 @@
 | Công cụ | Dùng để | Cần không | Cách có |
 |---|---|---|---|
 | Claude Code | Chạy toàn bộ quy trình | Bắt buộc | https://code.claude.com/docs/en/setup, đăng nhập bằng tài khoản Claude của bạn |
-| Node 20+, Git, Python 3.10+, Google Chrome | Nền cho mọi thứ dưới đây | Bắt buộc | `cai-dat.ps1` |
+| Node 22+, Git, Python 3.10+, Google Chrome | Nền cho mọi thứ dưới đây | Bắt buộc | `cai-dat.ps1` |
 | Playwright (thư viện) | Đọc trang, giả lập điện thoại, đo tốc độ, thử form | Bắt buộc | `cai-dat.mjs` |
 | MCP `playwright`, `chrome-devtools` | Claude tự mở, bấm, chụp, đo trang web | Bắt buộc | Có sẵn trong `.mcp.json`. Mở Claude lần đầu, bấm đồng ý khi được hỏi |
 | GitHub CLI `gh` | Tạo repo, push | Khi push | `cai-dat.ps1`, rồi **tự chạy** `gh auth login` |

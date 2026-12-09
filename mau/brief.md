@@ -2,7 +2,7 @@
 
 - **Ngày bắt đầu:**
 - **Nguồn thông tin:** <link chủ shop gửi>, đọc ngày <ngày>
-- **Giấy tờ:** <số công bố hoặc kiểm định>, file PDF ở `design/goc/`
+- **Giấy tờ:** <số công bố hoặc kiểm định>, file PDF ở `design/trang-goc/goc/`
 - **Mã giỏ hàng:** sản phẩm `<id>`, phân loại 0 = …, 1 = …
 - **Đường dẫn dự kiến:** https://polome.vn/<slug>/
 
