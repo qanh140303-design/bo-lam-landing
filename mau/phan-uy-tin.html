@@ -1,0 +1,30 @@
+<!-- Các phần tăng uy tín, chép vào index.html của trang mới. Bản hoàn chỉnh có CSS: du-an/_mau-d3k2/site/index.html và css/site.css.
+     GIỮ NGUYÊN id, name, class và data-* bên dưới: js/tu-van.js và tools/thu-landing.mjs tìm theo các tên đó.
+     Chữ [CẦN NỘI DUNG] phải thay bằng nội dung thật trước khi push. Chưa có lời khách thật thì xin chủ shop, không tự viết. -->
+
+<!-- 1. Lời người đã mua. data-danh-gia: mã sản phẩm trên Polome, nhiều mã cách nhau bằng dấu phẩy. Đánh giá đã duyệt trên Polome tự thêm vào đầu danh sách. -->
+<section class="k" id="khach"><div class="r">
+  <div class="diem"><h2>Người đã mua nói gì?</h2><p class="sao"><b>[CẦN NỘI DUNG: điểm]</b><span>trên 5, từ [CẦN NỘI DUNG: số] đánh giá<br>trên [CẦN NỘI DUNG: nơi lấy]</span></p></div>
+  <ul tabindex="0" aria-label="Lời khách đã mua, vuốt ngang để xem thêm" data-danh-gia="MA_SAN_PHAM"><li><p>[CẦN NỘI DUNG: lời khách thật, chép nguyên văn]</p><span>[Tên rút gọn, nơi ở]. Đã mua hàng</span></li></ul>
+  <p class="nho" data-polome hidden></p><p class="nho">Đánh giá thật của người đã mua. Cảm nhận của mỗi người có thể khác nhau.</p>
+</div></section>
+
+<!-- 2. Món kèm trong combo: phần riêng, hiện sẵn, đặt trước phần mua. Trang không có combo thì bỏ. -->
+<section class="k" id="mon-kem"><div class="r hai">
+  <img src="img/mon-kem.webp" alt="[CẦN NỘI DUNG: mô tả ảnh]" width="640" height="447" loading="lazy">
+  <div><h2>[CẦN NỘI DUNG: tên món kèm khách quen gọi] trong combo</h2>
+    <dl class="hang"><div><dt>Công dụng</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Cách dùng</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Dành cho</dt><dd>[CẦN NỘI DUNG]</dd></div><div><dt>Công bố số</dt><dd>[CẦN NỘI DUNG]</dd></div></dl></div>
+</div></section>
+
+<!-- 3. Để lại số. data-sp: mã sản phẩm gửi kèm cho shop. -->
+<section class="k" id="tu-van"><div class="r hai">
+  <div><h2>Để lại số, shop gọi lại cho bạn</h2><p class="dan">[CẦN NỘI DUNG: nói đúng điều khách hay băn khoăn]</p>
+    <form novalidate data-sp="MA_SAN_PHAM"><label for="sdt">Số điện thoại của bạn</label><div><input id="sdt" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" placeholder="0901 234 567" required aria-describedby="sdt-loi"><button class="nut" type="submit">Gọi lại cho tôi</button></div><p id="sdt-loi" role="alert" hidden></p><p class="nho">Bấm "Gọi lại cho tôi" là bạn đồng ý để Polome dùng số này, chỉ để gọi lại tư vấn cho yêu cầu này.</p></form>
+    <div class="xong" hidden><h3 tabindex="-1">Cảm ơn bạn!</h3><p></p></div>
+    <p class="hoac">Cần hỏi ngay: <a href="tel:0393266266">0393 266 266</a> hoặc <a href="https://zalo.me/0393266266">Zalo</a></p></div>
+  <div class="camket"><h3>Mua ở Polome</h3><ul><li><b>Nhận hàng mới trả tiền.</b> Bạn kiểm tra hàng trước khi thanh toán.</li><li><b>Đổi trả trong 7 ngày</b> nếu hàng lỗi.</li><li><b>Giấy công bố đầy đủ.</b> <a href="[CẦN NỘI DUNG: link PDF]">Mở hồ sơ</a> để tự kiểm tra.</li><li><b>Công ty có địa chỉ rõ ràng.</b> Công ty Cổ phần Sản xuất và Thương mại Polo Me, mã số thuế 0111720758, số 2A, đường 3.7/1 khu đô thị Gamuda Yên Sở, Hoàng Mai, Hà Nội.</li></ul></div>
+</div></section>
+
+<!-- 4. Thanh dính ở đáy màn, đặt ngay trước các thẻ script. js của trang thêm class "len" và bỏ inert khi khách cuộn qua màn đầu. -->
+<div id="dinh" inert><p><b>[CẦN NỘI DUNG: giá]</b><span>[CẦN NỘI DUNG: gói nào]</span></p><a class="hoi-shop" href="#tu-van">Tư vấn</a><a class="nut" href="[CẦN NỘI DUNG: link sản phẩm]">Mua</a></div>
+<script src="js/tu-van.js?v=1" defer></script>

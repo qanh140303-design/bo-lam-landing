@@ -1,0 +1,13 @@
+node_modules/
+tools/model/
+__pycache__/
+.playwright-mcp/
+.taste-skill/
+.impeccable/
+# mỗi trang là một dự án riêng, có repo git riêng, không đưa vào bộ này
+du-an/*
+!du-an/README.md
+.env*
+*.log
+tools/blender-mcp/
+.claude/settings.local.json

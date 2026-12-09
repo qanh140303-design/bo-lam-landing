@@ -1,0 +1,6 @@
+pillow>=11
+numpy>=2
+fonttools>=4.55
+brotli>=1.1
+pymupdf>=1.25
+onnxruntime>=1.20

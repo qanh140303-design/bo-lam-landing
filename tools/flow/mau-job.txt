@@ -1,0 +1,12 @@
+Việc tạo ảnh Google Flow: {TEN_VIEC}
+Tạo ảnh trong Google Flow bằng Chrome của chủ máy rồi tải về. Không đăng bài, không chia sẻ, không lưu nhân vật.
+CHỈ LÀM ẢNH, GIỚI HẠN 0 TÍN DỤNG. Trước mỗi lần bấm tạo, đọc số tín dụng Flow hiện ra. Khác 0 thì dừng và báo.
+Đọc docs/anh-va-3d.md trước. Đọc hết file {FILE_PROMPT}: mỗi khối mã là một prompt, dùng đúng nguyên văn.
+
+1. Mở tab mới tới https://flow.google.com/. Chưa đăng nhập thì dừng và báo, không tự đăng nhập. Tạo dự án mới tên "{TEN_VIEC}".
+2. Tắt Tác nhân Flow. Chọn Hình ảnh, model Nano Banana, 1 ảnh mỗi lần, tỉ lệ theo từng prompt.
+3. Với từng prompt: đưa chữ vào ô bằng JavaScript (focus [contenteditable=true], document.execCommand('insertText', false, prompt)), không có dấu xuống dòng. So lại chữ trong ô với prompt gốc. Prompt ghi "tham chiếu" thì thêm đúng ảnh đó vào câu lệnh trước. Bấm tạo xong, kiểm tra ô đã trống.
+4. Cách nhau ít nhất 40 giây giữa hai lần bấm tạo. Flow báo "hoạt động bất thường", từ chối vì chính sách, hoặc hỏi "Quyền sử dụng hình ảnh này": dừng ngay và báo để chủ máy quyết định.
+5. Xem từng ảnh ở cỡ lớn: tay, mặt, chữ lạ, dấu AI ở góc. Ảnh hỏng thì làm lại tối đa một lần.
+6. Tải bản 2K (không tốn tín dụng), từng ảnh một. Chuyển từ thư mục Tải xuống vào {THU_MUC_RA}, đặt tên theo tên prompt.
+7. Đóng tab của mình. In ra: đường dẫn từng ảnh, ảnh nào chưa được và vì sao, số tín dụng đã dùng.

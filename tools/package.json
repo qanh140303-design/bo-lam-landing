@@ -1,0 +1,8 @@
+{
+  "name": "bo-lam-landing-tools",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright": "^1.65.2" },
+  "devDependencies": { "esbuild": "^0.25.12" }
+}
